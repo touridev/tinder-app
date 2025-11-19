@@ -1,4 +1,4 @@
-![Logo of the project](https://github.com/Lucasdfg07/TinderAPP/blob/master/public/logo.png)
+![Logo of the project](https://github.com/touridev/tinder-app/blob/master/public/logo.png)
 
 
 ## Tinder APP
@@ -44,28 +44,28 @@ See [Configuration Reference](https://cli.vuejs.org/config/).
 ## How to use
 
  - Download de API to use together, into the URL:
- https://github.com/Lucasdfg07/OneBitTinderAPI
+ https://github.com/touridev/OneBitTinderAPI
 
  - Initialize the API using "rails s".
 
  - Initialize the APP and log into the app.
 
- ![Log in](https://github.com/Lucasdfg07/TinderAPP/blob/master/public/img1.png)
+ ![Log in](https://github.com/touridev/tinder-app/blob/master/public/img1.png)
 
 
  - Like or deny the perfil based in description or photo.
 
- ![Perfils](https://github.com/Lucasdfg07/TinderAPP/blob/master/public/img2.png)
+ ![Perfils](https://github.com/touridev/tinder-app/blob/master/public/img2.png)
 
 
  - You can also see your own perfil and add photos, or alter your informations.
 
- ![Own perfil](https://github.com/Lucasdfg07/TinderAPP/blob/master/public/img3.png)
+ ![Own perfil](https://github.com/touridev/tinder-app/blob/master/public/img3.png)
 
 
  - Or see your matches and init a chat with other perfils.
 
- ![Own perfil](https://github.com/Lucasdfg07/TinderAPP/blob/master/public/img4.png)
+ ![Own perfil](https://github.com/touridev/tinder-app/blob/master/public/img4.png)
 
 ## Features
 
@@ -80,20 +80,15 @@ The main features of the application are:
     - http://onebittinder.herokuapp.com/
     
     
-  - Repository: https://github.com/Lucasdfg07/TinderAPP
+  - Repository: https://github.com/touridev/tinder-app
     - In case of sensitive bugs like security vulnerabilities, please contact
-      Lucassiqueiraferandes07@gmail.com directly instead of using issue tracker. We value your effort
+      ftorjob@gmail.com directly instead of using issue tracker. We value your effort
       to improve the security and privacy of this project!
 
   ## Versioning
 
   1.0.0.0
 
-
-  ## Authors
-
-  * **Lucas Siqueira Fernandes** 
-
-  Please follow github and join us!
+  Please follow github and join me!
   Thanks to visiting me and good coding!
 
